@@ -4,7 +4,7 @@
 
 ### Überprüfung eines Regalfaches:
 
-Wenn ein bestimmtes Regalfach überprüft werden soll, kann die Nummer des entsprechenden Regals via den drei Eingabefeldern "Regalnummer:", "Regalboden:" und "Regalfach:" überprüft werden. Je nachdem, ob das Fach befüllt ist, können zwei seperate Werte für die booleanische Abfrage "Enthält Palette:" erscheinen: Nein oder Ja.
+Wenn ein bestimmtes Regalfach überprüft werden soll, kann die Nummer des entsprechenden Regals via den drei Eingabefeldern "Regalnummer:", "Regalboden:" und "Regalfach:" überprüft werden. Dieses Regal wird dann auf der Übersicht rechts rot markiert. Je nachdem, ob das Fach befüllt ist, können zwei seperate Werte für die booleanische Abfrage "Enthält Palette:" erscheinen: Nein oder Ja.
 
 ### Einlagern in ein Regalfach:
 
@@ -20,4 +20,10 @@ Sobald man das passende Regalfach ausgewählt hat, klickt man auf "Palette ausla
 
 ### Überprüfung des gesamten Lagers:
 
-Um das gesamte Lager angezeigt zu bekommen, klickt man auf "Gesamtes Lager anzeigen" 
+Um das gesamte Lager angezeigt zu bekommen, klickt man auf "Gesamtes Lager anzeigen", wodurch sich ein Fenster öffnet, was das gesamte Lager anzeigt. Dadurch kann man dann scrollen.
+
+
+
+## Überprüfung der Temperatursensoren
+
+Alle fünf Sekunden updaten sich sämtliche Sensoren. Diese können in der Ansicht unter "Temperatursensoren" gesichtet werden. Bei Temperaturen über -18°C (also -17.9°C und darüber) sendet das Programm eine Warnung, welche den entsprechenden Sensor beinhaltet sowie die Temperatur.
