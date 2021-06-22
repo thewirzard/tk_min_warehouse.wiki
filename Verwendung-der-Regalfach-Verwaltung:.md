@@ -23,4 +23,4 @@ Möchte man eine Palette aus einem Fach ausalgern, navigiert man zunächst zu de
 ## Position des Regalfachs im virtuellen Lager
 Auf der rechten Seite sieht man das Hochregallager virtuell dargestellt. Navigiert man zu einem Fach, sieht man hier durch ein rotes Viereck makiert, wo sich das Regalfach im Lager befindet.
 ## Automatische Speicherung
-Das gesamte Lager ist in einer Datenbank gespeichert. Alle gespeicherten Änderungen (Also Einlagern, Bearbeiten oder Auslagern einer Palette) werden dort hinterlegt und sind auch beim nächsten Start des Programms wieder vorhanden.
+Das gesamte Lager ist in einer Datenbank gespeichert. Alle gespeicherten Änderungen (also Einlagern, Bearbeiten oder Auslagern einer Palette) werden dort hinterlegt und sind auch beim nächsten Start des Programms wieder vorhanden.
